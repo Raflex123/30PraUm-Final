@@ -1,0 +1,105 @@
+body{
+    margin: 10px;
+     font-family: Arial;
+      background-color: black;
+       text-align: center;
+}
+.PraUm{
+    background-color: white;
+     padding: 20px 0;
+      border-radius: 20px;
+       color: darkred;
+}
+.menu{
+    background-color: darkgray;
+     padding: 20px;
+      border-radius: 30px;
+}
+.menu ul{
+    list-style: none;
+     margin: 0;
+      padding: 0;
+       display: flex;
+        justify-content: center;
+         gap: 40px;
+          align-items: center;
+}
+.menu a{
+    color: white;
+     text-decoration: none;
+      font-size: 18px;
+       font-weight: bold;
+        transition: color 0.3s, transform 0.3s;
+}
+.menu a:hover {
+   color: black;
+  transform: scale(1.1);
+}
+.menu li{
+    color: white;
+     font-size: 18px;
+      font-weight: bold;
+}
+#img{
+    width: 800px;
+     height: 500px;
+     transition: transform 0.3s, border 0.3s;
+}
+#img:hover {
+  transform: scale(1.02);   
+}
+.artistas{
+    padding: 15px;
+}
+.artistas div{
+    text-align: center;
+}
+.artistas img{
+    width: 300px;
+     height: 300px;
+      border-radius: 100%;
+       border: 2px solid black;
+       transition: transform 0.3s, border 0.3s;
+}
+.artistas img:hover {
+  transform: scale(1.05);   
+  border: 2px solid black; 
+}
+.div1{
+    display: flex;
+     justify-content: center;
+      gap: 30px;
+       flex-wrap: wrap;
+}
+.matuê{
+    margin-top: 15px;
+     font-size: 36px;
+      color: white;
+       -webkit-text-stroke: 2px darkblue;
+        text-shadow: 0 0 10px darkblue;
+}
+.wiu{
+    margin-top: 15px;
+     font-size: 36px;
+      color: white;
+       -webkit-text-stroke: 2px darkred;
+        text-shadow: 0 0 10px darkred;
+}
+.teto{
+    margin-top: 15px;
+     font-size: 36px;
+      color: white;
+       -webkit-text-stroke: 2px gray;
+        text-shadow: 0 0 10px gray;
+}
+.brandão85{
+    margin-top: 15px;
+     font-size: 36px;
+      color: white;
+       -webkit-text-stroke: 2px black;
+        text-shadow: 0 0 10px black;
+}
+h2{
+    color: darkred;
+     padding: 20px;
+}
